@@ -83,7 +83,7 @@ android {
 dependencies {
     //noinspection GradleDependency
     implementation("androidx.core:core-ktx:1.17.0")
-    implementation("androidx.fragment:fragment-ktx:1.9.1")
+    implementation("androidx.fragment:fragment-ktx:1.9.2")
     implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.11.0")
     implementation("androidx.preference:preference-ktx:1.2.1")
